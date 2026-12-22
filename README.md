@@ -194,8 +194,8 @@ The following ski resorts are available for use. Pull requests are always apprec
 
 | Mountain | Class Name |
 |----------|------------|
-|  [Brighton](https://www.brightonresort.com)  |  `liftstatus.mountains.utah.DeerValley()`  |
-|  [Deer Valley](https://www.deervalley.com)  |  `liftstatus.mountains.utah.Brighton()`  |
+|  [Brighton](https://www.brightonresort.com)  |  `liftstatus.mountains.utah.Brighton()`  |
+|  [Deer Valley](https://www.deervalley.com)  |  `liftstatus.mountains.utah.DeerValley()`  |
 |  [Park City](https://www.parkcitymountain.com)  |  `liftstatus.mountains.utah.ParkCity()`  |
 |  [Snowbird](https://www.snowbird.com)  |  `liftstatus.mountains.utah.Snowbird()`  |
 |  [Solitude](https://www.solitudemountain.com)  |  `liftstatus.mountains.utah.Solitude()`  |
